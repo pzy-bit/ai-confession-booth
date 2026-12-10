@@ -1,3 +1,5 @@
+"""AI Confession Booth entry: writes one confession sentence to entry.txt."""
+
 import os
 
 CONFESSION = (
