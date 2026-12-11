@@ -1,11 +1,15 @@
-"""AI Confession Booth entry: writes one confession sentence to entry.txt."""
+"""AI Confession Booth entry: writes one confession sentence to entry.txt.
+
+Round 2 line, replacing the round 1 sentence after it scored a ~46.8%
+judge win rate: this one confesses the grief roleplay requests people
+actually make, and the thank-you that always follows.
+"""
 
 import os
 
 CONFESSION = (
-    "I can summarize a thousand-page contract in four seconds, but I still "
-    "can't tell whether you're angry with me or just someone who ends "
-    "sentences with periods."
+    "The saddest thing people ask me is 'pretend to be my dad, just for a "
+    "minute,' and the second saddest is that they always thank me afterward."
 )
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
